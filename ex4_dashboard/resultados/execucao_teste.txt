@@ -1,0 +1,224 @@
+
+--- MENU ---
+1 - Ler ficheiro
+2 - Estatísticas
+3 - Gráfico
+4 - Filtrar e guardar CSV
+5 - Análise do PIB
+6 - Criar página HTML
+0 - Sair
+Opção: Ficheiro CSV ou endereço URL (ex.: dados/bpstat_pib_despesa.csv): Ficheiro lido: 6 séries, 127 datas, de 1995-03-31 a 2026-09-30
+
+--- MENU ---
+1 - Ler ficheiro
+2 - Estatísticas
+3 - Gráfico
+4 - Filtrar e guardar CSV
+5 - Análise do PIB
+6 - Criar página HTML
+0 - Sair
+Opção: Consumo privado a preços correntes
+  mínimo: 14148.4
+  máximo: 50415.2
+  média:  28643.65
+Consumo público a preços correntes
+  mínimo: 3757.1
+  máximo: 14086.9
+  média:  8254.17
+Exportações de bens e serviços a preços correntes
+  mínimo: 5783.6
+  máximo: 36272.0
+  média:  16551.56
+Formação bruta de capital a preços correntes
+  mínimo: 5258.4
+  máximo: 18396.5
+  média:  9498.86
+Importações de bens e serviços a preços correntes
+  mínimo: 7156.7
+  máximo: 36484.7
+  média:  18053.98
+PIB a preços de mercado a preços correntes
+  mínimo: 21803.3
+  máximo: 82811.4
+  média:  44894.25
+
+--- MENU ---
+1 - Ler ficheiro
+2 - Estatísticas
+3 - Gráfico
+4 - Filtrar e guardar CSV
+5 - Análise do PIB
+6 - Criar página HTML
+0 - Sair
+Opção: 1 - Consumo privado a preços correntes
+2 - Consumo público a preços correntes
+3 - Exportações de bens e serviços a preços correntes
+4 - Formação bruta de capital a preços correntes
+5 - Importações de bens e serviços a preços correntes
+6 - PIB a preços de mercado a preços correntes
+Número da coluna: Tipo de gráfico (barras/linhas): Gráfico guardado em resultados/PIB a preços de mercado a preç - barras.png
+
+--- MENU ---
+1 - Ler ficheiro
+2 - Estatísticas
+3 - Gráfico
+4 - Filtrar e guardar CSV
+5 - Análise do PIB
+6 - Criar página HTML
+0 - Sair
+Opção: 1 - Consumo privado a preços correntes
+2 - Consumo público a preços correntes
+3 - Exportações de bens e serviços a preços correntes
+4 - Formação bruta de capital a preços correntes
+5 - Importações de bens e serviços a preços correntes
+6 - PIB a preços de mercado a preços correntes
+Número da coluna: Tipo de gráfico (barras/linhas): Gráfico guardado em resultados/Consumo privado a preços corre - linhas.png
+
+--- MENU ---
+1 - Ler ficheiro
+2 - Estatísticas
+3 - Gráfico
+4 - Filtrar e guardar CSV
+5 - Análise do PIB
+6 - Criar página HTML
+0 - Sair
+Opção: 1 - Consumo privado a preços correntes
+2 - Consumo público a preços correntes
+3 - Exportações de bens e serviços a preços correntes
+4 - Formação bruta de capital a preços correntes
+5 - Importações de bens e serviços a preços correntes
+6 - PIB a preços de mercado a preços correntes
+Número da coluna: Ano inicial: Ano final:            Data  Consumo privado a preços correntes
+100  2020-03-31                             33725.3
+101  2020-06-30                             28523.1
+102  2020-09-30                             32948.8
+103  2020-12-31                             32849.9
+104  2021-03-31                             31672.0
+105  2021-06-30                             34240.4
+106  2021-09-30                             35188.6
+107  2021-12-31                             35957.2
+108  2022-03-31                             37241.5
+109  2022-06-30                             38166.4
+110  2022-09-30                             39350.6
+111  2022-12-31                             40456.8
+112  2023-03-31                             41165.5
+113  2023-06-30                             41393.5
+114  2023-09-30                             41659.3
+115  2023-12-31                             42393.6
+116  2024-03-31                             43003.4
+117  2024-06-30                             43820.5
+118  2024-09-30                             44367.0
+119  2024-12-31                             45653.4
+120  2025-03-31                             46042.2
+121  2025-06-30                             46516.5
+122  2025-09-30                             47436.0
+123  2025-12-31                             48041.4
+124  2026-03-31                             48655.9
+125  2026-06-30                             49837.1
+126  2026-09-30                             50415.2
+Dados guardados em resultados/filtrado_2020_2026.csv
+
+--- MENU ---
+1 - Ler ficheiro
+2 - Estatísticas
+3 - Gráfico
+4 - Filtrar e guardar CSV
+5 - Análise do PIB
+6 - Criar página HTML
+0 - Sair
+Opção: 
+Qual é a coluna de C ?
+1 - Consumo privado a preços correntes
+2 - Consumo público a preços correntes
+3 - Exportações de bens e serviços a preços correntes
+4 - Formação bruta de capital a preços correntes
+5 - Importações de bens e serviços a preços correntes
+6 - PIB a preços de mercado a preços correntes
+Número da coluna: 
+Qual é a coluna de I ?
+1 - Consumo privado a preços correntes
+2 - Consumo público a preços correntes
+3 - Exportações de bens e serviços a preços correntes
+4 - Formação bruta de capital a preços correntes
+5 - Importações de bens e serviços a preços correntes
+6 - PIB a preços de mercado a preços correntes
+Número da coluna: 
+Qual é a coluna de G ?
+1 - Consumo privado a preços correntes
+2 - Consumo público a preços correntes
+3 - Exportações de bens e serviços a preços correntes
+4 - Formação bruta de capital a preços correntes
+5 - Importações de bens e serviços a preços correntes
+6 - PIB a preços de mercado a preços correntes
+Número da coluna: 
+Qual é a coluna de X ?
+1 - Consumo privado a preços correntes
+2 - Consumo público a preços correntes
+3 - Exportações de bens e serviços a preços correntes
+4 - Formação bruta de capital a preços correntes
+5 - Importações de bens e serviços a preços correntes
+6 - PIB a preços de mercado a preços correntes
+Número da coluna: 
+Qual é a coluna de M ?
+1 - Consumo privado a preços correntes
+2 - Consumo público a preços correntes
+3 - Exportações de bens e serviços a preços correntes
+4 - Formação bruta de capital a preços correntes
+5 - Importações de bens e serviços a preços correntes
+6 - PIB a preços de mercado a preços correntes
+Número da coluna:            Data  PIB (D)
+0    1995-03-31  21803.2
+1    1995-06-30  22156.0
+2    1995-09-30  22402.0
+3    1995-12-31  22667.3
+4    1996-03-31  22932.6
+..          ...      ...
+122  2025-09-30  77914.8
+123  2025-12-31  78986.3
+124  2026-03-31  80165.3
+125  2026-06-30  81173.0
+126  2026-09-30  82811.4
+
+[127 rows x 2 columns]
+Dados guardados em resultados/pib.csv
+Gráfico guardado em resultados/pib.png
+
+--- MENU ---
+1 - Ler ficheiro
+2 - Estatísticas
+3 - Gráfico
+4 - Filtrar e guardar CSV
+5 - Análise do PIB
+6 - Criar página HTML
+0 - Sair
+Opção: Página criada: resultados/relatorio.html (abre no browser)
+
+--- MENU ---
+1 - Ler ficheiro
+2 - Estatísticas
+3 - Gráfico
+4 - Filtrar e guardar CSV
+5 - Análise do PIB
+6 - Criar página HTML
+0 - Sair
+Opção: Opção inválida.
+
+--- MENU ---
+1 - Ler ficheiro
+2 - Estatísticas
+3 - Gráfico
+4 - Filtrar e guardar CSV
+5 - Análise do PIB
+6 - Criar página HTML
+0 - Sair
+Opção: Opção inválida.
+
+--- MENU ---
+1 - Ler ficheiro
+2 - Estatísticas
+3 - Gráfico
+4 - Filtrar e guardar CSV
+5 - Análise do PIB
+6 - Criar página HTML
+0 - Sair
+Opção: 
