@@ -2,12 +2,23 @@
 
 def raiz_quadrada(a):
 
+    # Nao existe raiz quadrada real de um numero negativo
+    if a < 0:
+        raise ValueError("Nao existe raiz quadrada real de um numero negativo.")
+
+    # A raiz de 0 e 0 (evita a divisao por zero)
+    if a == 0:
+        return 0.0
+
     # Definir a aproximacao inicial
     x = a
 
-    # Aplicar a formula de Heron 20 vezes
-    for i in range(20):
-        x = (x + a/x) / 2
+    # Aplicar a formula de Heron ate o valor deixar de mudar (no maximo 2000 vezes)
+    for i in range(2000):
+        novo = (x + a/x) / 2
+        if novo == x:
+            break
+        x = novo
 
     # Devolver o resultado obtido
     return x
