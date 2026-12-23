@@ -45,6 +45,10 @@ def ler_ficheiro():
     except KeyError:
         print("O ficheiro não tem o formato dos ficheiros do BPstat.")
         return None
+    except ValueError:
+        # ficheiro vazio ou que não é um CSV
+        print("O ficheiro está vazio ou não é um ficheiro CSV válido.")
+        return None
 
 
 def escolher_coluna(tabela):
