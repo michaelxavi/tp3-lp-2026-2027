@@ -27,6 +27,8 @@ def comparar(nome, resultado_mymath, resultado_math):
     # Comentar os resultados obtidos
     if diferenca == 0:
         print("Os resultados sao iguais.")
+    elif round(resultado_mymath, 15) == round(resultado_math, 15):
+        print("Diferenca so depois da 15.a casa decimal (arredondamento dos numeros reais).")
     else:
         print("Existe uma diferenca entre os resultados.")
 
