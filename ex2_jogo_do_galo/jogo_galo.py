@@ -37,6 +37,15 @@ def verificar_vitoria(tabuleiro, jogador):
     return False
 
 
+# Pedir uma linha ou coluna ao humano (repete se não for um número)
+def ler_posicao(mensagem):
+    while True:
+        try:
+            return int(input(mensagem)) - 1
+        except ValueError:
+            print("Tens de escrever um número entre 1 e 3.")
+
+
 # Avaliar o resultado das possíveis jogadas do computador
 def minimax(tabuleiro, jogador, jogadas):
 
@@ -189,8 +198,8 @@ while continuar == "s":
 
         else:
             # Pedir ao humano a linha e a coluna da jogada
-            linha = int(input("Escolhe uma linha entre 1 e 3: ")) - 1
-            coluna = int(input("Escolhe uma coluna entre 1 e 3: ")) - 1
+            linha = ler_posicao("Escolhe uma linha entre 1 e 3: ")
+            coluna = ler_posicao("Escolhe uma coluna entre 1 e 3: ")
 
             # Verificar se a posição é válida e está livre
             while (linha < 0 or linha > 2 or
@@ -198,8 +207,8 @@ while continuar == "s":
                    tabuleiro[linha][coluna] != " "):
 
                 print("Posição inválida ou já ocupada. Tenta novamente.")
-                linha = int(input("Escolhe uma linha entre 1 e 3: ")) - 1
-                coluna = int(input("Escolhe uma coluna entre 1 e 3: ")) - 1
+                linha = ler_posicao("Escolhe uma linha entre 1 e 3: ")
+                coluna = ler_posicao("Escolhe uma coluna entre 1 e 3: ")
 
         # Coloca o símbolo do jogador na posição escolhida
         tabuleiro[linha][coluna] = jogador
